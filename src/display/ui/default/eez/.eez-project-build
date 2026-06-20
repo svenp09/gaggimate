@@ -20,6 +20,7 @@
     "images/ui_image_equality_40x40.c",
     "images/ui_image_floppy_disks_30x30.c",
     "images/ui_image_flowmeter.c",
+    "images/ui_image_foxbms.c",
     "images/ui_image_gallery.c",
     "images/ui_image_indicator.c",
     "images/ui_image_indicator_small.c",
