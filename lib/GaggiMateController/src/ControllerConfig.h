@@ -143,7 +143,7 @@ const ControllerConfig GM_PRO_REV_1x = {.name = "GaggiMate Pro Rev 1.0",
                                         .ext5Pin = 13,
                                         .capabilites = {
                                             .dimming = true,
-                                            .pressure = true,
+                                            .pressure = false,
                                             .ssrPump = false,
                                             .ledControls = false,
                                             .tof = false,
