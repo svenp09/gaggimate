@@ -1,6 +1,6 @@
 #include "images.h"
 
-const ext_img_desc_t images[46] = {
+const ext_img_desc_t images[47] = {
     {"angle-down-40x40", &img_angle_down_40x40},
     {"angle-left-40x40", &img_angle_left_40x40},
     {"angle-right-40x40", &img_angle_right_40x40},
